@@ -22,7 +22,7 @@
 
 ## 批量修复 Bug
 
-这个会话命名为“fix-bugs”，按 D:\work\ai-codex-toolkit\ai-instructions\bugfix.md 连续处理整批 Bug。清单：【链接】。
+这个会话命名为“fix-bugs”，按 D:\work\ai-codex-toolkit\ai-instructions\bugfix.md 连续处理整批 Bug。Bug 清单【粘贴链接】，浏览器【Edge 或 Chrome】，处理人【可选，留空默认 ai】。允许本会话通过所选浏览器访问清单链接所在的站点，仅用于读取和回填这份清单。
 
 ## 服务器log分析
 
